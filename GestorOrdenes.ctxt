@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=GestorOrdenes
+comment1.params=calculador
+comment1.target=GestorOrdenes(ICalculadorPrecios)
+comment2.params=carrito
+comment2.target=void\ procesarCompra(CarritoCompras)
+numComments=3

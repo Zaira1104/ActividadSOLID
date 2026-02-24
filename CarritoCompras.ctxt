@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=CarritoCompras
+comment1.params=item
+comment1.target=void\ agregarItem(ElementoCarrito)
+comment2.params=
+comment2.target=java.util.List\ getItems()
+comment3.params=
+comment3.target=void\ limpiar()
+numComments=4
