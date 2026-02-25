@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=HistorialOrdenes
+comment0.text=\r\n\ Registro\ hist\u00F3rico\ de\ todas\ las\ ventas\ realizadas.\r\n
+comment1.params=clienteId\ total
+comment1.target=void\ guardarOrden(int,\ double)
+comment2.params=
+comment2.target=void\ mostrarHistorial()
+numComments=3
